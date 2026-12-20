@@ -1,0 +1,816 @@
+{
+ "home-interior": [
+  {
+   "slug": "interior-style",
+   "name": "Interior Style",
+   "url": "home-interior/interior-style/",
+   "summary": "Every home needs a design language before it needs furniture. We help you choose a style, from warm contemporary and Indo-modern to minimal and classic, and carry it through colour, material and light.",
+   "includes": [
+    "Style discovery session with mood boards",
+    "Material and finish palette for every room",
+    "Colour schemes that suit Indian daylight",
+    "Furniture, lighting and decor direction",
+    "3D views before any work begins"
+   ],
+   "images": [
+    "assets/images/photos/living-room-arched-windows-exposed-a89-card.jpg",
+    "assets/images/photos/living-room-rattan-pendants-plants-a120-card.jpg",
+    "assets/images/photos/boho-living-room-leather-sofa-a125-card.jpg",
+    "assets/images/photos/living-room-dark-wall-monochrome-a136-card.jpg",
+    "assets/images/photos/living-room-geometric-art-orange-a48-card.jpg",
+    "assets/images/photos/colourful-living-room-orange-armchair-a138-card.jpg"
+   ]
+  },
+  {
+   "slug": "wardrobes-and-loft",
+   "name": "Wardrobes and Loft",
+   "url": "home-interior/wardrobes-and-loft/",
+   "summary": "Storage that fits the way you dress, travel and store. Our wardrobes and lofts are planned to the centimetre, with internal fittings chosen around what you actually keep.",
+   "includes": [
+    "Sliding, hinged and walk-in wardrobe layouts",
+    "Lofts sized for suitcases and seasonal storage",
+    "Internal drawers, trays and tie racks",
+    "Laminate, acrylic, veneer and lacquer finishes",
+    "Soft-close hardware from reputed brands"
+   ],
+   "images": [
+    "assets/images/photos/bedroom-wardrobe-shutters-window-seat-b3-card.jpg",
+    "assets/images/photos/open-wardrobe-neatly-organised-clothing-a61-card.jpg",
+    "assets/images/photos/tall-builtin-loft-shelf-unit-a79-card.jpg",
+    "assets/images/photos/bedroom-tufted-headboard-panel-wardrobes-b5-card.jpg",
+    "assets/images/photos/bright-bedroom-ceiling-fan-black-a109-card.jpg"
+   ]
+  },
+  {
+   "slug": "crockery-unit",
+   "name": "Crockery Unit",
+   "url": "home-interior/crockery-unit/",
+   "summary": "A crockery unit is part storage and part display. We design units that keep everyday dinnerware close at hand and show off the pieces you love behind glass and soft light.",
+   "includes": [
+    "Glass-front display with profile lighting",
+    "Closed storage for daily-use dinnerware",
+    "Bar and serving counters on request",
+    "Integration with dining and living layouts",
+    "Durable finishes that are easy to clean"
+   ],
+   "images": [
+    "assets/images/photos/foyer-crockery-console-arched-mirror-b7-card.jpg",
+    "assets/images/photos/midcentury-wooden-sideboard-armchair-a72-card.jpg",
+    "assets/images/photos/dining-room-green-velvet-chairs-a135-card.jpg",
+    "assets/images/photos/wooden-console-ceramic-decor-books-a30-card.jpg"
+   ]
+  },
+  {
+   "slug": "living-room-interior",
+   "name": "Living Room Interior",
+   "url": "home-interior/living-room-interior/",
+   "summary": "The living room is where your home greets people. We plan seating, circulation, lighting and storage so the space works for quiet evenings and full-house festivals alike.",
+   "includes": [
+    "Furniture layout planned around movement",
+    "Feature walls in panelling, stone or texture",
+    "Layered lighting with dimmable scenes",
+    "Curtains, rugs and soft furnishings",
+    "Seating for family gatherings and guests"
+   ],
+   "images": [
+    "assets/images/photos/living-room-tan-leather-sofa-a36-card.jpg",
+    "assets/images/photos/indian-living-room-warm-drapes-b2-card.jpg",
+    "assets/images/photos/living-dining-room-gardenfacing-glass-a115-card.jpg",
+    "assets/images/photos/living-room-clerestory-window-orange-a139-card.jpg",
+    "assets/images/photos/soft-neutral-living-room-round-a143-card.jpg",
+    "assets/images/photos/open-living-dining-space-large-a53-card.jpg",
+    "assets/images/photos/living-room-geometric-wall-panel-b9-card.jpg"
+   ]
+  },
+  {
+   "slug": "electrical-and-plumbing-work",
+   "name": "Electrical and Plumbing Work",
+   "url": "home-interior/electrical-and-plumbing-work/",
+   "summary": "Good interiors depend on what sits behind the walls. We plan and execute wiring, switch positions, water lines and drainage alongside the design, so nothing has to be broken open later.",
+   "includes": [
+    "Electrical layout matched to furniture plans",
+    "Concealed wiring with ISI-marked materials",
+    "Modular switches and smart-home ready points",
+    "Plumbing for kitchens, bathrooms and utility",
+    "Testing and handover documentation"
+   ],
+   "images": [
+    "assets/images/photos/electrician-installing-wall-switchboard-a141-card.jpg",
+    "assets/images/photos/electrical-conduits-inside-open-stud-c43-card.jpg",
+    "assets/images/photos/craftsman-measuring-timber-work-site-a75-card.jpg",
+    "assets/images/photos/floating-oak-vanity-twin-vessel-a80-card.jpg"
+   ]
+  },
+  {
+   "slug": "bathroom-interior",
+   "name": "Bathroom Interior",
+   "url": "home-interior/bathroom-interior/",
+   "summary": "We design bathrooms that feel calm, stay dry and are easy to maintain, with careful waterproofing, sensible storage and fittings chosen for Indian water conditions.",
+   "includes": [
+    "Wet and dry zoning with glass partitions",
+    "Waterproofing and slope planning",
+    "Vanity units with concealed storage",
+    "Anti-skid tiles and stone finishes",
+    "Lighting and mirrors for daily routines"
+   ],
+   "images": [
+    "assets/images/photos/marble-bathroom-twin-round-mirrors-a56-card.jpg",
+    "assets/images/photos/freestanding-stone-bathtub-textured-wall-a20-card.jpg",
+    "assets/images/photos/bathroom-glass-shower-enclosure-black-a71-card.jpg",
+    "assets/images/photos/darktoned-bathroom-freestanding-tub-a94-card.jpg",
+    "assets/images/photos/bright-bathroom-freestanding-tub-a140-card.jpg",
+    "assets/images/photos/marble-bathroom-timber-vanity-a112-card.jpg",
+    "assets/images/photos/bright-bathroom-wallhung-basin-hanging-a35-card.jpg"
+   ]
+  },
+  {
+   "slug": "wallpaper-design",
+   "name": "Wallpaper Design",
+   "url": "home-interior/wallpaper-design/",
+   "summary": "Wallpaper adds pattern, depth and personality in a single day of work. We help you select designs that suit the room and install them with proper surface preparation.",
+   "includes": [
+    "Curated catalogues of textures and prints",
+    "Custom murals and photo wallpapers",
+    "Moisture-resistant options for humid rooms",
+    "Professional surface preparation",
+    "Clean installation with minimal disruption"
+   ],
+   "images": [
+    "assets/images/photos/dining-room-damask-wallpaper-chandelier-b24-card.jpg",
+    "assets/images/photos/room-patterned-blue-wallpaper-b26-card.jpg",
+    "assets/images/photos/living-room-teal-feature-wall-a122-card.jpg",
+    "assets/images/photos/living-room-navy-wall-brass-a126-card.jpg"
+   ]
+  },
+  {
+   "slug": "modular-kitchen-design",
+   "name": "Modular Kitchen Design",
+   "url": "home-interior/modular-kitchen-design/",
+   "summary": "Indian cooking needs a kitchen that handles heat, spice and daily volume. We plan modular kitchens around your cooking habits, with ergonomic heights and storage for every vessel.",
+   "includes": [
+    "L-shape, U-shape, parallel and island layouts",
+    "Tall units, pull-outs and corner solutions",
+    "Chimney, hob and appliance integration",
+    "Quartz and granite countertop options",
+    "Moisture-resistant carcass materials"
+   ],
+   "images": [
+    "assets/images/photos/white-modular-kitchen-black-pendants-a4-card.jpg",
+    "assets/images/photos/wood-white-kitchen-breakfast-island-a102-card.jpg",
+    "assets/images/photos/contemporary-kitchen-tall-units-island-b4-card.jpg",
+    "assets/images/photos/open-kitchen-display-partition-island-b6-card.jpg",
+    "assets/images/photos/kitchen-marble-counter-fresh-produce-a42-card.jpg",
+    "assets/images/photos/grey-white-kitchen-island-chandelier-a57-card.jpg",
+    "assets/images/photos/lshaped-kitchen-deep-grey-open-a91-card.jpg",
+    "assets/images/photos/white-kitchen-island-seating-pendant-a19-card.jpg",
+    "assets/images/photos/classic-white-kitchen-glassfront-cabinets-a43-card.jpg"
+   ]
+  },
+  {
+   "slug": "tv-unit",
+   "name": "TV Unit",
+   "url": "home-interior/tv-unit/",
+   "summary": "A TV unit is often the largest feature in a living room. We design units that hide wires, hold your devices and frame the screen with panelling, shelves or stone.",
+   "includes": [
+    "Wall panelling in wood, fluted or stone finishes",
+    "Concealed cable management",
+    "Storage for set-top boxes and speakers",
+    "Floating or floor-standing designs",
+    "Accent lighting for a softer glow"
+   ],
+   "images": [
+    "assets/images/photos/tv-wall-vertical-oak-slats-b8-card.jpg",
+    "assets/images/photos/floating-tv-wall-shelves-warm-a78-card.jpg",
+    "assets/images/photos/living-room-dark-tv-wall-a87-card.jpg",
+    "assets/images/photos/bright-living-room-low-white-a6-card.jpg",
+    "assets/images/photos/media-room-ambient-led-lighting-b31-card.jpg"
+   ]
+  },
+  {
+   "slug": "outdoor-utility-area-space-planning",
+   "name": "Outdoor Utility Area Space Planning",
+   "url": "home-interior/outdoor-utility-area-space-planning/",
+   "summary": "Balconies, verandahs and utility areas deserve the same care as the rooms inside. We plan washing, drying, storage and seating so these spaces stay useful and pleasant.",
+   "includes": [
+    "Utility layouts for washing and drying",
+    "Weather-resistant materials and finishes",
+    "Balcony seating and vertical planters",
+    "Covered verandahs and sit-outs",
+    "Drainage and lighting planning"
+   ],
+   "images": [
+    "assets/images/photos/balcony-seating-vertical-planters-a130-card.jpg",
+    "assets/images/photos/covered-verandah-wicker-seating-a50-card.jpg",
+    "assets/images/photos/living-room-opening-onto-pool-a96-card.jpg",
+    "assets/images/photos/villa-courtyard-pool-lit-night-a0-card.jpg",
+    "assets/images/photos/white-villa-infinity-pool-a108-card.jpg"
+   ]
+  },
+  {
+   "slug": "dining-room-interior",
+   "name": "Dining Room Interior",
+   "url": "home-interior/dining-room-interior/",
+   "summary": "We design dining spaces that bring the family together, with the right table size, comfortable seating and lighting that makes every meal feel considered.",
+   "includes": [
+    "Table sizing for daily use and guests",
+    "Pendant and chandelier lighting",
+    "Crockery and serving storage",
+    "Seating in fabric, cane or leather",
+    "Integration with kitchen and living areas"
+   ],
+   "images": [
+    "assets/images/photos/solid-wood-dining-table-facing-a117-card.jpg",
+    "assets/images/photos/dining-area-pendant-lights-living-a51-card.jpg",
+    "assets/images/photos/dining-table-grey-chairs-openplan-a110-card.jpg",
+    "assets/images/photos/minimal-dining-corner-round-table-a25-card.jpg"
+   ]
+  },
+  {
+   "slug": "bed-room-interior",
+   "name": "Bed Room Interior",
+   "url": "home-interior/bed-room-interior/",
+   "summary": "A bedroom should help you rest. We plan beds, wardrobes, study corners and lighting so the room feels quiet, organised and personal.",
+   "includes": [
+    "Bed and headboard design with storage",
+    "Wardrobe and dresser planning",
+    "Soft lighting and bedside controls",
+    "Kids and guest bedroom layouts",
+    "Acoustic and blackout curtain options"
+   ],
+   "images": [
+    "assets/images/photos/elegant-bedroom-tufted-headboard-bedside-a18-card.jpg",
+    "assets/images/photos/bedroom-orange-accent-cushions-abstract-a31-card.jpg",
+    "assets/images/photos/calm-white-bedroom-soft-grey-a83-card.jpg",
+    "assets/images/photos/warm-bedroom-timber-ceiling-garden-a119-card.jpg",
+    "assets/images/photos/bedroom-channeltufted-bed-dark-walls-a131-card.jpg",
+    "assets/images/photos/bedroom-chandelier-framed-art-a133-card.jpg",
+    "assets/images/photos/hotelstyle-bedroom-upholstered-headboard-a142-card.jpg",
+    "assets/images/photos/bedroom-botanical-prints-rattan-light-a123-card.jpg",
+    "assets/images/photos/bedroom-patterned-rug-grey-feature-a52-card.jpg"
+   ]
+  },
+  {
+   "slug": "indoor-space-planning",
+   "name": "Indoor Space Planning",
+   "url": "home-interior/indoor-space-planning/",
+   "summary": "Space planning decides how a home feels before a single finish is chosen. We study how you live and arrange rooms, circulation and storage to make every square foot count.",
+   "includes": [
+    "Measured site survey and floor plans",
+    "Furniture layouts with clearances",
+    "Circulation and natural light study",
+    "Vastu-aware planning on request",
+    "Revisions until the layout works for you"
+   ],
+   "images": [
+    "assets/images/photos/designer-drafting-interior-layouts-paper-a67-card.jpg",
+    "assets/images/photos/designer-sketching-floor-plan-drafting-a16-card.jpg",
+    "assets/images/photos/open-living-room-flowing-into-a104-card.jpg",
+    "assets/images/photos/openplan-apartment-dining-table-reading-a26-card.jpg",
+    "assets/images/photos/floating-timber-staircase-doubleheight-home-a14-card.jpg",
+    "assets/images/photos/glass-staircase-overlooking-pool-a99-card.jpg"
+   ]
+  },
+  {
+   "slug": "home-painting-services",
+   "name": "Home Painting Services",
+   "url": "home-interior/home-painting-services/",
+   "summary": "Fresh paint changes a home faster than anything else. We handle colour selection, surface preparation and finishing with clean, well-supervised teams.",
+   "includes": [
+    "Colour consultation with sample patches",
+    "Interior emulsions, textures and enamels",
+    "Putty, primer and crack repair",
+    "Furniture covering and daily clean-up",
+    "Low-VOC paint options"
+   ],
+   "images": [
+    "assets/images/photos/paint-roller-applying-soft-blue-a54-card.jpg",
+    "assets/images/photos/study-deep-green-painted-walls-a92-card.jpg",
+    "assets/images/photos/living-room-dark-wall-monochrome-a136-card.jpg",
+    "assets/images/photos/entry-console-rattan-pendant-round-a137-card.jpg"
+   ]
+  },
+  {
+   "slug": "pooja-room-design",
+   "name": "Pooja Room and Shelves",
+   "url": "home-interior/pooja-room-design/",
+   "summary": "A pooja space should feel serene and be easy to care for. We design mandirs, pooja shelves and prayer rooms in wood, stone and Corian, with lighting that respects the space.",
+   "includes": [
+    "Wall-mounted pooja shelves for compact homes",
+    "Full pooja rooms with doors and jaali",
+    "Marble, wood and Corian finishes",
+    "Storage for lamps, incense and festival items",
+    "Warm, soft lighting and bell-friendly ceilings"
+   ],
+   "images": [
+    "assets/images/photos/white-marble-pooja-shrine-carved-b10-card.jpg",
+    "assets/images/photos/pooja-niche-lotus-motifs-soft-b11-card.jpg",
+    "assets/images/photos/carved-golden-mandir-deity-b19-card.jpg",
+    "assets/images/photos/ornate-ganesha-mandir-carved-arch-b15-card.jpg",
+    "assets/images/photos/hands-holding-lit-diya-b20-card.jpg",
+    "assets/images/photos/rows-lit-diyas-b23-card.jpg"
+   ]
+  }
+ ],
+ "office-interior": [
+  {
+   "slug": "glazing-cladding",
+   "name": "Glazing Cladding",
+   "url": "office-interior/glazing-cladding/",
+   "summary": "Glass and cladding shape how your office looks from the street and how much daylight reaches your desks. We design and install facades that balance views, heat control and privacy.",
+   "includes": [
+    "Structural and semi-unitised glazing",
+    "Performance glass for heat and glare control",
+    "ACP, HPL and stone cladding",
+    "Frosted films and branding on glass",
+    "Weather sealing and maintenance access"
+   ],
+   "images": [
+    "assets/images/photos/glass-curtainwall-towers-seen-below-a5-card.jpg",
+    "assets/images/photos/glasswalled-meeting-room-highrise-office-c2-card.jpg",
+    "assets/images/photos/building-facade-dark-panels-timber-a107-card.jpg",
+    "assets/images/photos/home-facade-perforated-breezeblock-screen-a101-card.jpg"
+   ]
+  },
+  {
+   "slug": "false-ceiling",
+   "name": "False Ceiling",
+   "url": "office-interior/false-ceiling/",
+   "summary": "A well-planned ceiling hides services, improves acoustics and sets the light in your workspace. We design gypsum, grid and baffle ceilings coordinated with HVAC and lighting.",
+   "includes": [
+    "Gypsum, mineral fibre and metal ceilings",
+    "Acoustic panels for open offices",
+    "Cut-outs for lights, diffusers and sensors",
+    "Access panels for maintenance",
+    "Cove and linear lighting integration"
+   ],
+   "images": [
+    "assets/images/photos/grid-ceiling-recessed-light-panels-b27-card.jpg",
+    "assets/images/photos/coffered-ceiling-recessed-downlights-b22-card.jpg",
+    "assets/images/photos/linear-led-lights-commercial-space-c41-card.jpg",
+    "assets/images/photos/living-room-false-ceiling-cove-b29-card.jpg",
+    "assets/images/photos/living-room-coffered-false-ceiling-b32-card.jpg"
+   ]
+  },
+  {
+   "slug": "flooring-designs",
+   "name": "Flooring Designs",
+   "url": "office-interior/flooring-designs/",
+   "summary": "Office floors take heavy daily traffic. We recommend and install flooring that stays good-looking, quiet underfoot and simple to maintain.",
+   "includes": [
+    "Carpet tiles for acoustics and easy replacement",
+    "Vinyl and LVT for high-traffic zones",
+    "Vitrified tiles and stone for receptions",
+    "Raised flooring for cable management",
+    "Wooden finishes for cabins and lounges"
+   ],
+   "images": [
+    "assets/images/photos/long-office-corridor-glass-cabins-c19-card.jpg",
+    "assets/images/photos/herringbone-parquet-floor-sunlit-room-b21-card.jpg",
+    "assets/images/photos/industrial-office-polished-concrete-floor-a12-card.jpg",
+    "assets/images/photos/wideplank-timber-flooring-b25-card.jpg",
+    "assets/images/photos/entry-passage-timber-floor-slim-a68-card.jpg"
+   ]
+  },
+  {
+   "slug": "cctv",
+   "name": "CCTV",
+   "url": "office-interior/cctv/",
+   "summary": "Security that is planned with the interiors looks neater and covers more. We design camera layouts that protect entrances, work areas and assets without cluttering the ceiling.",
+   "includes": [
+    "Site survey and coverage planning",
+    "IP and HD cameras with night vision",
+    "NVR storage sized for your retention needs",
+    "Remote viewing on mobile",
+    "Neat cable routing within ceilings"
+   ],
+   "images": [
+    "assets/images/photos/rows-security-cameras-mounted-wall-a44-card.jpg",
+    "assets/images/photos/wallmounted-bullet-security-camera-c40-card.jpg",
+    "assets/images/photos/dome-security-camera-mounted-bracket-c3-card.jpg",
+    "assets/images/photos/surveillance-control-room-video-wall-c4-card.jpg"
+   ]
+  },
+  {
+   "slug": "access-control-system",
+   "name": "Access Control System",
+   "url": "office-interior/access-control-system/",
+   "summary": "Control who enters which room and when. We install card, PIN, biometric and mobile access systems that integrate with your doors and attendance software.",
+   "includes": [
+    "RFID card, PIN and biometric readers",
+    "Electromagnetic and electric strike locks",
+    "Visitor management options",
+    "Attendance and HR software integration",
+    "Emergency release and fire alarm interface"
+   ],
+   "images": [
+    "assets/images/photos/smart-door-lock-operated-smartphone-a45-card.jpg",
+    "assets/images/photos/keypad-access-reader-brick-wall-c35-card.jpg",
+    "assets/images/photos/fingerprint-access-smartphone-c28-card.jpg",
+    "assets/images/photos/flush-white-door-access-reader-c24-card.jpg"
+   ]
+  },
+  {
+   "slug": "hvac-works",
+   "name": "HVAC Works",
+   "url": "office-interior/hvac-works/",
+   "summary": "Comfortable temperature and clean air keep teams focused. We coordinate HVAC design with ceilings and layouts so ducts, diffusers and units sit where they should.",
+   "includes": [
+    "Split, cassette and VRF systems",
+    "Ducting coordinated with false ceilings",
+    "Fresh air and ventilation planning",
+    "Energy-efficient equipment selection",
+    "Annual maintenance support"
+   ],
+   "images": [
+    "assets/images/photos/split-air-conditioner-white-wall-b1-card.jpg",
+    "assets/images/photos/wallmounted-air-conditioner-fluted-wall-b0-card.jpg",
+    "assets/images/photos/exposed-ceiling-services-red-fire-c26-card.jpg",
+    "assets/images/photos/commercial-airconditioning-units-facade-b13-card.jpg"
+   ]
+  },
+  {
+   "slug": "door-system",
+   "name": "Door System",
+   "url": "office-interior/door-system/",
+   "summary": "Doors carry the identity of each room. We supply and install office doors in glass, wood and metal with hardware suited to traffic, privacy and fire rating.",
+   "includes": [
+    "Frameless and framed glass doors",
+    "Flush and veneered timber doors",
+    "Fire-rated doors where required",
+    "Automatic sliding entrances",
+    "Floor springs, closers and handles"
+   ],
+   "images": [
+    "assets/images/photos/office-corridor-timber-doors-c32-card.jpg",
+    "assets/images/photos/flush-wooden-double-door-white-a49-card.jpg",
+    "assets/images/photos/flush-white-door-access-reader-c24-card.jpg",
+    "assets/images/photos/aluminiumframed-glass-sliding-door-c27-card.jpg"
+   ]
+  },
+  {
+   "slug": "cabin-and-partitions",
+   "name": "Cabin and Partitions",
+   "url": "office-interior/cabin-and-partitions/",
+   "summary": "Cabins and partitions define how people work together. We design glass, gypsum and modular partitions that give privacy without losing light.",
+   "includes": [
+    "Full-height and half-height glass partitions",
+    "Acoustic gypsum and drywall cabins",
+    "Demountable modular partition systems",
+    "Manifestation and frosting for privacy",
+    "Integrated blinds and doors"
+   ],
+   "images": [
+    "assets/images/photos/glass-partition-walls-dividing-open-a10-card.jpg",
+    "assets/images/photos/blackframed-glass-cabins-along-office-a11-card.jpg",
+    "assets/images/photos/private-office-cabin-glass-partition-c1-card.jpg",
+    "assets/images/photos/small-office-cabin-white-desks-c11-card.jpg",
+    "assets/images/photos/glass-boardroom-inside-open-office-c13-card.jpg"
+   ]
+  },
+  {
+   "slug": "wall-designs",
+   "name": "Wall Designs",
+   "url": "office-interior/wall-designs/",
+   "summary": "Walls carry your brand, absorb sound and set the mood. We design feature walls, panelling and graphics that make the office feel distinctly yours.",
+   "includes": [
+    "Brand walls and reception backdrops",
+    "Wood, fabric and acoustic panelling",
+    "Textured paints and wall finishes",
+    "Graphic murals and wayfinding",
+    "Writable and magnetic surfaces"
+   ],
+   "images": [
+    "assets/images/photos/office-reception-timber-wall-panelling-c29-card.jpg",
+    "assets/images/photos/tv-wall-vertical-oak-slats-b8-card.jpg",
+    "assets/images/photos/living-room-dark-vertical-slat-a85-card.jpg",
+    "assets/images/photos/reception-lobby-timber-panels-pendant-c12-card.jpg"
+   ]
+  },
+  {
+   "slug": "fire-and-safety",
+   "name": "Fire and Safety",
+   "url": "office-interior/fire-and-safety/",
+   "summary": "Safety systems must be planned, approved and maintained. We integrate fire detection and suppression with your interiors so compliance does not spoil the design.",
+   "includes": [
+    "Smoke and heat detection systems",
+    "Sprinkler and hydrant coordination",
+    "Fire extinguishers and signage",
+    "Emergency lighting and exit routes",
+    "Documentation for approvals"
+   ],
+   "images": [
+    "assets/images/photos/fire-extinguishers-mounted-wall-b33-card.jpg",
+    "assets/images/photos/fire-hose-box-hydrant-valve-c8-card.jpg",
+    "assets/images/photos/fire-sprinkler-valves-red-pipework-c5-card.jpg",
+    "assets/images/photos/fire-hydrant-valve-white-wall-c6-card.jpg"
+   ]
+  },
+  {
+   "slug": "lights-works",
+   "name": "Lights Works",
+   "url": "office-interior/lights-works/",
+   "summary": "Lighting affects productivity, comfort and energy bills. We design layered office lighting with the right lux levels for desks, meeting rooms and lounges.",
+   "includes": [
+    "LED panels, linear and track lighting",
+    "Lux-level planning for workstations",
+    "Feature pendants for lounges and receptions",
+    "Sensors and daylight controls",
+    "Energy-efficient fixtures"
+   ],
+   "images": [
+    "assets/images/photos/busy-office-exposed-red-services-c36-card.jpg",
+    "assets/images/photos/brass-dome-pendant-lights-warm-a32-card.jpg",
+    "assets/images/photos/white-pendant-lamp-minimal-counter-a27-card.jpg",
+    "assets/images/photos/linear-led-lights-commercial-space-c41-card.jpg"
+   ]
+  },
+  {
+   "slug": "network-control",
+   "name": "Network Control",
+   "url": "office-interior/network-control/",
+   "summary": "Reliable networks are now basic office infrastructure. We plan structured cabling, racks and Wi-Fi coverage together with furniture and ceilings.",
+   "includes": [
+    "Cat6 and fibre structured cabling",
+    "Rack and server room setup",
+    "Wi-Fi coverage planning",
+    "Labelled and documented ports",
+    "Floor boxes and desk connectivity"
+   ],
+   "images": [
+    "assets/images/photos/server-rack-organised-network-cabling-a47-card.jpg",
+    "assets/images/photos/network-patch-panel-neatly-routed-a33-card.jpg",
+    "assets/images/photos/surveillance-control-room-video-wall-c4-card.jpg",
+    "assets/images/photos/open-office-heightadjustable-desks-c34-card.jpg"
+   ]
+  },
+  {
+   "slug": "video-conferencing-works",
+   "name": "Video Conferencing Works",
+   "url": "office-interior/video-conferencing-works/",
+   "summary": "Hybrid meetings need rooms that sound and look right. We design conference rooms with screens, cameras, microphones and acoustics that work every time.",
+   "includes": [
+    "Display and camera positioning",
+    "Ceiling and table microphones",
+    "Acoustic treatment for clear speech",
+    "One-touch meeting room controls",
+    "Cable management in tables and walls"
+   ],
+   "images": [
+    "assets/images/photos/meeting-room-display-screen-timber-b12-card.jpg",
+    "assets/images/photos/boardroom-projection-screen-slatted-ceiling-b14-card.jpg",
+    "assets/images/photos/video-meeting-room-round-table-b30-card.jpg",
+    "assets/images/photos/glasswalled-boardroom-long-conference-table-a3-card.jpg",
+    "assets/images/photos/conference-room-long-timber-table-b17-card.jpg"
+   ]
+  }
+ ],
+ "commercial-interior": [
+  {
+   "slug": "glazing-cladding",
+   "name": "Glazing Cladding",
+   "url": "commercial-interior/glazing-cladding/",
+   "summary": "Shopfronts, showrooms and hospitality facades rely on glass and cladding to attract visitors. We create durable, eye-catching exteriors that are practical to maintain.",
+   "includes": [
+    "Shopfront and showroom glazing",
+    "ACP and HPL facade cladding",
+    "Canopies and entrance features",
+    "Signage-ready surfaces",
+    "Heat-reflective and toughened glass"
+   ],
+   "images": [
+    "assets/images/photos/atrium-steel-columns-circular-skylight-c31-card.jpg",
+    "assets/images/photos/contemporary-apartment-facade-dark-cladding-a34-card.jpg",
+    "assets/images/photos/modern-house-exterior-timber-white-a86-card.jpg",
+    "assets/images/photos/glass-curtainwall-towers-seen-below-a5-card.jpg"
+   ]
+  },
+  {
+   "slug": "false-ceiling",
+   "name": "False Ceiling",
+   "url": "commercial-interior/false-ceiling/",
+   "summary": "In retail, hospitality and showrooms, the ceiling shapes how a space feels. We design layered ceilings that guide the eye and hide services.",
+   "includes": [
+    "Layered gypsum ceilings with coves",
+    "Open-cell and baffle ceilings",
+    "Feature ceilings for lobbies and dining",
+    "Coordination with sprinklers and AC",
+    "Moisture-resistant boards where needed"
+   ],
+   "images": [
+    "assets/images/photos/marble-lobby-layered-ceiling-lights-c16-card.jpg",
+    "assets/images/photos/hotel-reception-chandelier-marble-c22-card.jpg",
+    "assets/images/photos/commercial-hall-linear-ceiling-lights-c15-card.jpg",
+    "assets/images/photos/grid-ceiling-recessed-light-panels-b27-card.jpg"
+   ]
+  },
+  {
+   "slug": "flooring-designs",
+   "name": "Flooring Designs",
+   "url": "commercial-interior/flooring-designs/",
+   "summary": "Commercial floors must handle footfall, trolleys and cleaning. We select finishes that keep their look while matching your brand.",
+   "includes": [
+    "Large-format vitrified tiles",
+    "Marble, granite and terrazzo",
+    "Hospitality-grade carpets",
+    "Epoxy and polished concrete",
+    "Anti-skid entrances and ramps"
+   ],
+   "images": [
+    "assets/images/photos/hotel-lobby-patterned-carpet-arched-c21-card.jpg",
+    "assets/images/photos/marble-lobby-layered-ceiling-lights-c16-card.jpg",
+    "assets/images/photos/reception-lobby-timber-panels-pendant-c12-card.jpg",
+    "assets/images/photos/wideplank-timber-flooring-b25-card.jpg"
+   ]
+  },
+  {
+   "slug": "cctv",
+   "name": "CCTV",
+   "url": "commercial-interior/cctv/",
+   "summary": "Shops, restaurants and hotels need clear coverage of entrances, billing counters and stock. We install discreet camera systems designed around your floor plan.",
+   "includes": [
+    "Coverage of entries, cash and stock areas",
+    "Discreet dome cameras for retail",
+    "Central monitoring for multiple outlets",
+    "Mobile viewing for owners",
+    "Long retention storage options"
+   ],
+   "images": [
+    "assets/images/photos/security-cameras-pole-against-blue-c0-card.jpg",
+    "assets/images/photos/dome-security-camera-mounted-bracket-c3-card.jpg",
+    "assets/images/photos/security-camera-textured-wall-c42-card.jpg",
+    "assets/images/photos/surveillance-control-room-video-wall-c4-card.jpg"
+   ]
+  },
+  {
+   "slug": "access-control-system",
+   "name": "Access Control System",
+   "url": "commercial-interior/access-control-system/",
+   "summary": "From staff entrances to stockrooms and hotel floors, we install access systems that keep commercial spaces secure and well managed.",
+   "includes": [
+    "Staff and back-of-house access",
+    "Turnstiles and flap barriers",
+    "Hotel and service area controls",
+    "Integration with CCTV and alarms",
+    "Audit trails and reports"
+   ],
+   "images": [
+    "assets/images/photos/security-turnstiles-entrance-c38-card.jpg",
+    "assets/images/photos/keypad-access-reader-brick-wall-c35-card.jpg",
+    "assets/images/photos/technician-configuring-access-control-panel-c20-card.jpg",
+    "assets/images/photos/fingerprint-access-smartphone-c28-card.jpg"
+   ]
+  },
+  {
+   "slug": "hvac-works",
+   "name": "HVAC Works",
+   "url": "commercial-interior/hvac-works/",
+   "summary": "Customers stay longer in comfortable spaces. We plan efficient air-conditioning and ventilation for showrooms, restaurants and hospitality projects.",
+   "includes": [
+    "VRF and ducted systems for large areas",
+    "Kitchen exhaust and fresh air",
+    "Air curtains for entrances",
+    "Zoned temperature control",
+    "Service access planning"
+   ],
+   "images": [
+    "assets/images/photos/commercial-airconditioning-units-facade-b13-card.jpg",
+    "assets/images/photos/exposed-ceiling-services-red-fire-c26-card.jpg",
+    "assets/images/photos/technician-installing-ceiling-services-lift-c23-card.jpg",
+    "assets/images/photos/split-air-conditioner-white-wall-b1-card.jpg"
+   ]
+  },
+  {
+   "slug": "door-system",
+   "name": "Door System",
+   "url": "commercial-interior/door-system/",
+   "summary": "Entrances set the first impression for every visitor. We install commercial door systems built for heavy use and smooth movement.",
+   "includes": [
+    "Automatic sliding and swing doors",
+    "Glass shopfront doors",
+    "Rolling shutters and grilles",
+    "Fire-rated exits",
+    "Heavy-duty hardware"
+   ],
+   "images": [
+    "assets/images/photos/aluminiumframed-glass-sliding-door-c27-card.jpg",
+    "assets/images/photos/hotel-lobby-patterned-carpet-arched-c21-card.jpg",
+    "assets/images/photos/office-corridor-timber-doors-c32-card.jpg",
+    "assets/images/photos/flush-white-door-access-reader-c24-card.jpg"
+   ]
+  },
+  {
+   "slug": "cabin-and-partitions",
+   "name": "Cabin and Partitions",
+   "url": "commercial-interior/cabin-and-partitions/",
+   "summary": "Commercial spaces often need flexible rooms for staff, storage and private service. We design partitions that can change as your business grows.",
+   "includes": [
+    "Glass partitions for managers and billing",
+    "Drywall back-of-house rooms",
+    "Demountable systems for flexibility",
+    "Acoustic partitions for clinics and salons",
+    "Branded manifestation on glass"
+   ],
+   "images": [
+    "assets/images/photos/glass-boardroom-inside-open-office-c13-card.jpg",
+    "assets/images/photos/office-corridor-frosted-glass-partitions-c10-card.jpg",
+    "assets/images/photos/office-lobby-glass-meeting-pod-c37-card.jpg",
+    "assets/images/photos/blackframed-glass-cabins-along-office-a11-card.jpg"
+   ]
+  },
+  {
+   "slug": "wall-designs",
+   "name": "Wall Designs",
+   "url": "commercial-interior/wall-designs/",
+   "summary": "Feature walls carry your brand story. We design display walls, panelling and graphic finishes for showrooms, cafes and hotels.",
+   "includes": [
+    "Display walls with shelving and lighting",
+    "Timber and fluted panelling",
+    "Brand graphics and murals",
+    "Stone and textured finishes",
+    "Durable, washable coatings"
+   ],
+   "images": [
+    "assets/images/photos/marble-reception-desk-brass-trim-c25-card.jpg",
+    "assets/images/photos/hotel-lounge-fluted-timber-walls-c7-card.jpg",
+    "assets/images/photos/retail-shelving-planter-boutique-c33-card.jpg",
+    "assets/images/photos/clothing-boutique-timber-slat-wall-c18-card.jpg"
+   ]
+  },
+  {
+   "slug": "fire-and-safety",
+   "name": "Fire and Safety",
+   "url": "commercial-interior/fire-and-safety/",
+   "summary": "Commercial occupancy brings stricter safety requirements. We coordinate fire safety with your design so approvals and aesthetics both work.",
+   "includes": [
+    "Detection and alarm systems",
+    "Sprinkler and hydrant integration",
+    "Kitchen suppression for restaurants",
+    "Exit signage and emergency lighting",
+    "Compliance documentation"
+   ],
+   "images": [
+    "assets/images/photos/fire-hydrant-valve-white-wall-c6-card.jpg",
+    "assets/images/photos/fire-sprinkler-valves-red-pipework-c5-card.jpg",
+    "assets/images/photos/fire-hose-box-hydrant-valve-c8-card.jpg",
+    "assets/images/photos/fire-extinguishers-mounted-wall-b33-card.jpg"
+   ]
+  },
+  {
+   "slug": "lights-works",
+   "name": "Lights Works",
+   "url": "commercial-interior/lights-works/",
+   "summary": "Light sells products and sets the mood for diners and guests. We design accent, ambient and decorative lighting for commercial interiors.",
+   "includes": [
+    "Accent lighting for displays",
+    "Decorative pendants and chandeliers",
+    "Facade and signage lighting",
+    "Scene control for restaurants",
+    "Energy-efficient LED fittings"
+   ],
+   "images": [
+    "assets/images/photos/lounge-layered-ceiling-light-rings-c39-card.jpg",
+    "assets/images/photos/hotel-reception-chandelier-marble-c22-card.jpg",
+    "assets/images/photos/restaurant-interior-dark-timber-warm-a24-card.jpg",
+    "assets/images/photos/linear-led-lights-commercial-space-c41-card.jpg"
+   ]
+  },
+  {
+   "slug": "network-control",
+   "name": "Network Control",
+   "url": "commercial-interior/network-control/",
+   "summary": "Billing, payments, guest Wi-Fi and cameras all depend on the network. We plan robust cabling and wireless coverage for commercial spaces.",
+   "includes": [
+    "Structured cabling for POS and offices",
+    "Guest and staff Wi-Fi separation",
+    "Rack and UPS setup",
+    "Integration with CCTV and access systems",
+    "Documentation for your IT team"
+   ],
+   "images": [
+    "assets/images/photos/surveillance-control-room-video-wall-c4-card.jpg",
+    "assets/images/photos/server-rack-organised-network-cabling-a47-card.jpg",
+    "assets/images/photos/network-patch-panel-neatly-routed-a33-card.jpg",
+    "assets/images/photos/open-office-heightadjustable-desks-c34-card.jpg"
+   ]
+  },
+  {
+   "slug": "video-conferencing-works",
+   "name": "Video Conferencing Works",
+   "url": "commercial-interior/video-conferencing-works/",
+   "summary": "Training rooms, hotel meeting halls and showrooms increasingly need video. We set up AV systems that are simple for staff and guests to use.",
+   "includes": [
+    "Meeting and training room AV",
+    "Large displays and projectors",
+    "Audio systems for halls",
+    "Room booking panels",
+    "Easy controls for staff"
+   ],
+   "images": [
+    "assets/images/photos/boardroom-panoramic-city-view-b18-card.jpg",
+    "assets/images/photos/conference-room-long-timber-table-b17-card.jpg",
+    "assets/images/photos/boardroom-projection-screen-slatted-ceiling-b14-card.jpg",
+    "assets/images/photos/meeting-room-display-screen-timber-b12-card.jpg"
+   ]
+  }
+ ]
+}

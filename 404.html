@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-hbvdrF0OBNZfUhU4KoeFF1OQTLq2FUIGzjRhA1OJBZM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'"><meta name="robots" content="noindex">
+<title>Page not found</title><script>(function(){var seg=location.pathname.split('/').filter(Boolean),host=location.hostname;
+function go(base){var rest=location.pathname.slice(base.length).replace(/\/(index\.html)?$/,'');
+if(/^[a-z0-9][a-z0-9-]{1,39}$/.test(rest)){location.replace(base+'index.html?c='+rest);return;}
+var l=document.createElement('link');l.rel='stylesheet';l.href=base+'assets/css/styles.css';document.head.appendChild(l);
+function fix(){document.querySelectorAll('[data-home]').forEach(function(a){a.href=base+a.getAttribute('data-home');});document.documentElement.classList.add('ok');}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix);else fix();}
+if(seg.length&&/\.github\.io$/.test(host)){fetch('/'+seg[0]+'/assets/js/site-config.js',{method:'HEAD'}).then(function(r){go(r.ok?'/'+seg[0]+'/':'/');}).catch(function(){go('/');});}else go('/');})();</script></head>
+<body class="has-hero"><main id="main" class="sec banner banner--plain"><div class="wrap"><span class="eyebrow">Error 404</span><h1>This page could not be found</h1>
+<p>The page may have moved. Use the links below to continue.</p><p class="mt"><a class="btn btn--light" data-home="index.html" href="/">Go to the home page</a> <a class="btn btn--ghost" data-home="contact/index.html" href="/contact/">Contact us</a> <a class="btn btn--ghost" data-home="sitemap/index.html" href="/sitemap/">Sitemap</a></p></div></main></body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="no-js" data-page="admin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Visual editor</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script src="../assets/js/site-config.js"></script>
+<script src="../assets/js/core.js"></script>
+</head>
+<body class="adm edt">
+<header class="ebar">
+  <a class="abtn abtn--sm" href="index.html">&larr; Dashboard</a>
+  <label class="sr-only" for="page">Page</label><select id="page" class="epage"></select>
+  <div class="devs" role="group" aria-label="Preview size">
+    <button type="button" class="abtn abtn--sm" data-dev="mobile" aria-pressed="false">Mobile</button>
+    <button type="button" class="abtn abtn--sm" data-dev="tablet" aria-pressed="false">Tablet</button>
+    <button type="button" class="abtn abtn--sm" data-dev="desktop" aria-pressed="true">Desktop</button>
+  </div>
+  <span id="status" class="estatus" role="status"></span>
+  <a class="abtn abtn--sm abtn--pri" href="index.html#publish">Publish</a>
+  <button type="button" class="abtn abtn--sm abtn--ghost" id="logout">Sign out</button>
+</header>
+<div class="ewrap">
+  <aside class="epanel" aria-label="Editor panel">
+    <h2>Sections on this page</h2>
+    <ul id="sections" class="seclist2"></ul>
+    <h2>Selected element</h2>
+    <div id="inspector"></div>
+  </aside>
+  <div class="estage" id="stage" data-device="desktop"><iframe id="frame" title="Page preview"></iframe></div>
+</div>
+<script src="../assets/js/admin-common.js" defer></script>
+<script src="../assets/js/editor.js" defer></script>
+</body>
+</html>

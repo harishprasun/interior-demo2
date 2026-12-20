@@ -1,0 +1,115 @@
+/* Breakpoints: 360 small phone, 480 large phone, 768 tablet, 1024 small laptop, 1180 desktop nav, 1440 wide */
+@media (max-width:359px){
+  :root{--hdr-h:62px}
+  .logo__mark{width:32px;height:32px}
+  .logo__name{font-size:1.12rem}
+  .abar a{font-size:.66rem;letter-spacing:.06em;gap:6px}
+  .btn{padding:0 18px;letter-spacing:.1em}
+  .hdr__in{gap:10px}
+}
+@media (min-width:480px){
+  .grid{gap:12px}
+  .tst{grid-auto-columns:70%}
+  .svc{grid-template-columns:repeat(1,minmax(0,1fr))}
+}
+@media (min-width:600px){
+  .trust__row{grid-template-columns:repeat(4,1fr)}
+  .trust__item{border-bottom:0}
+  .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .cats .cat:first-child{grid-column:span 2;aspect-ratio:16/9}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .insta{grid-template-columns:repeat(3,1fr);gap:6px}
+  .reel{aspect-ratio:4/3}
+  .sitemap-cols{grid-template-columns:repeat(2,1fr)}
+  .drawer__foot .btn{font-size:.8rem}
+}
+@media (min-width:768px){
+  :root{--hdr-h:76px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .split{grid-template-columns:1fr 1fr;gap:60px}
+  .split--rev>:first-child{order:2}
+  .hero__frame{inset:calc(var(--hdr-h) + 24px) 24px 24px}
+  .hero__body{padding-bottom:72px}
+  .scroll-cue{display:inline-flex}
+  .price{grid-template-columns:repeat(3,1fr);align-items:stretch}
+  .plan--pop{transform:translateY(-14px)}
+  .contact{grid-template-columns:1.1fr .9fr}
+  .map{aspect-ratio:auto;min-height:100%}
+  .map--wide{aspect-ratio:21/9;min-height:0}
+  .ftr__grid{grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+  .tst{grid-auto-columns:calc(50% - 8px)}
+  .step{padding-left:96px}
+  .feat{grid-template-columns:1fr 1fr}
+  .reel{aspect-ratio:16/9}
+  .banner .wrap{padding-bottom:64px}
+}
+@media (min-width:1024px){
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cats{grid-template-columns:1.25fr 1fr 1fr}
+  .cats .cat:first-child{grid-column:auto;aspect-ratio:auto}
+  .cats .cat{aspect-ratio:3/4}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .why{grid-template-columns:repeat(3,1fr)}
+  .svc{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(5,1fr);gap:24px}
+  .step{padding:90px 0 0;border-top:0}
+  .step::before{top:0;left:6px}
+  .steps--6{grid-template-columns:repeat(3,1fr);row-gap:48px}
+  .tst{grid-auto-columns:calc(33.333% - 11px)}
+  .insta{grid-template-columns:repeat(6,1fr)}
+  .insta .tile:nth-child(n+7){display:none}
+  .sitemap-cols{grid-template-columns:repeat(3,1fr)}
+}
+/* Desktop navigation switches on at 1180px so labels are never cropped on iPad Pro landscape */
+@media (min-width:1180px){
+  .nav{display:block}
+  .burger{display:none}
+  .hdr__cta{display:inline-flex;min-height:44px;padding:0 18px;font-size:.72rem}
+  .hdr__call{display:none}
+  body{--bar-h:0px}
+  .abar{display:none}
+  .fab{display:flex;flex-direction:column;gap:12px;position:fixed;right:24px;bottom:24px;z-index:55;opacity:0;transform:translateY(20px);pointer-events:none;transition:all .4s var(--ease)}
+  .fab.is-on{opacity:1;transform:none;pointer-events:auto}
+  .fab a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);color:#fff;position:relative}
+  .fab a svg{width:24px;height:24px}
+  .fab .is-wa{background:#1f7a4d}
+  .fab .is-call{background:var(--c-ink)}
+  .fab a span{position:absolute;right:70px;white-space:nowrap;background:var(--c-ink);color:#fff;font-size:.74rem;letter-spacing:.1em;padding:8px 12px;opacity:0;transform:translateX(8px);transition:all .25s;pointer-events:none}
+  .fab a:hover span,.fab a:focus-visible span{opacity:1;transform:none}
+  .ftr{padding-bottom:28px}
+  .hero__body{padding-bottom:90px}
+}
+@media (min-width:1180px){ .logo{flex-shrink:0} .logo__name,.logo__tag{max-width:none} }
+@media (min-width:1180px) and (max-width:1439px){
+  .nav__link{padding:0 8px;letter-spacing:.06em;font-size:.72rem}
+  .nav__link::after{left:8px;right:8px}
+  .logo__tag{display:none}
+  .hdr__in{gap:12px}
+}
+@media (min-width:1180px) and (max-width:1365px){ .hdr__cta{display:none} .hdr__call{display:inline-grid} }
+@media (min-width:1440px){
+  :root{--wrap:1320px}
+  .mega__grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (min-width:1920px){
+  :root{--wrap:1480px}
+  body{font-size:1.06rem}
+}
+/* Landscape phones: keep hero usable */
+@media (max-height:520px) and (orientation:landscape){
+  .hero{min-height:520px}
+  .hero h1{font-size:2.2rem}
+  .drawer .m-link,.drawer .m-acc{min-height:48px;font-size:1.2rem}
+}
+/* Hover-capable pointers only */
+@media (hover:none){
+  .tile figcaption{opacity:1;font-size:.7rem}
+}
+@media (min-width:1180px){
+  .hdr .wrap{max-width:none;padding-left:max(28px,env(safe-area-inset-left));padding-right:max(28px,env(safe-area-inset-right))}
+  .hdr__cta{flex-shrink:0}
+}
+@media (min-width:1600px){ .hdr .wrap{max-width:1560px} }

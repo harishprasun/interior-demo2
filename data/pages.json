@@ -1,0 +1,2252 @@
+[
+{
+"id": "home",
+"title": "Home page",
+"sections": [
+{
+"key": "home.hero",
+"label": "Hero"
+},
+{
+"key": "home.trust",
+"label": "Trust strip"
+},
+{
+"key": "home.intro",
+"label": "Introduction"
+},
+{
+"key": "home.portfolio",
+"label": "Portfolio preview"
+},
+{
+"key": "home.reel",
+"label": "Showreel"
+},
+{
+"key": "home.projects",
+"label": "Featured projects"
+},
+{
+"key": "home.process",
+"label": "Process"
+},
+{
+"key": "home.why",
+"label": "Why choose us"
+},
+{
+"key": "home.areas",
+"label": "Service areas"
+},
+{
+"key": "home.testimonials",
+"label": "Testimonials"
+},
+{
+"key": "home.pricing",
+"label": "Pricing"
+},
+{
+"key": "home.faq",
+"label": "FAQ"
+},
+{
+"key": "home.insta",
+"label": "Instagram gallery"
+},
+{
+"key": "home.contact",
+"label": "Contact and booking"
+},
+{
+"key": "home.map",
+"label": "Map"
+},
+{
+"key": "home.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "about",
+"title": "About Us",
+"sections": [
+{
+"key": "about.banner",
+"label": "Page banner"
+},
+{
+"key": "about.story",
+"label": "Story"
+},
+{
+"key": "about.values",
+"label": "Values"
+},
+{
+"key": "about.process",
+"label": "Process"
+},
+{
+"key": "about.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior",
+"title": "Home Interior Services in Tamil Nadu",
+"sections": [
+{
+"key": "home-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior.list",
+"label": "Services"
+},
+{
+"key": "home-interior.why",
+"label": "Why choose us"
+},
+{
+"key": "home-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/interior-style",
+"title": "Interior Style",
+"sections": [
+{
+"key": "home-interior:interior-style.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:interior-style.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:interior-style.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:interior-style.process",
+"label": "Process"
+},
+{
+"key": "home-interior:interior-style.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:interior-style.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:interior-style.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/wardrobes-and-loft",
+"title": "Wardrobes and Loft",
+"sections": [
+{
+"key": "home-interior:wardrobes-and-loft.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:wardrobes-and-loft.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:wardrobes-and-loft.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:wardrobes-and-loft.process",
+"label": "Process"
+},
+{
+"key": "home-interior:wardrobes-and-loft.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:wardrobes-and-loft.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:wardrobes-and-loft.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/crockery-unit",
+"title": "Crockery Unit",
+"sections": [
+{
+"key": "home-interior:crockery-unit.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:crockery-unit.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:crockery-unit.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:crockery-unit.process",
+"label": "Process"
+},
+{
+"key": "home-interior:crockery-unit.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:crockery-unit.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:crockery-unit.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/living-room-interior",
+"title": "Living Room Interior",
+"sections": [
+{
+"key": "home-interior:living-room-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:living-room-interior.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:living-room-interior.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:living-room-interior.process",
+"label": "Process"
+},
+{
+"key": "home-interior:living-room-interior.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:living-room-interior.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:living-room-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/electrical-and-plumbing-work",
+"title": "Electrical and Plumbing Work",
+"sections": [
+{
+"key": "home-interior:electrical-and-plumbing-work.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:electrical-and-plumbing-work.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:electrical-and-plumbing-work.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:electrical-and-plumbing-work.process",
+"label": "Process"
+},
+{
+"key": "home-interior:electrical-and-plumbing-work.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:electrical-and-plumbing-work.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:electrical-and-plumbing-work.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/bathroom-interior",
+"title": "Bathroom Interior",
+"sections": [
+{
+"key": "home-interior:bathroom-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:bathroom-interior.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:bathroom-interior.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:bathroom-interior.process",
+"label": "Process"
+},
+{
+"key": "home-interior:bathroom-interior.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:bathroom-interior.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:bathroom-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/wallpaper-design",
+"title": "Wallpaper Design",
+"sections": [
+{
+"key": "home-interior:wallpaper-design.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:wallpaper-design.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:wallpaper-design.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:wallpaper-design.process",
+"label": "Process"
+},
+{
+"key": "home-interior:wallpaper-design.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:wallpaper-design.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:wallpaper-design.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/modular-kitchen-design",
+"title": "Modular Kitchen Design",
+"sections": [
+{
+"key": "home-interior:modular-kitchen-design.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:modular-kitchen-design.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:modular-kitchen-design.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:modular-kitchen-design.process",
+"label": "Process"
+},
+{
+"key": "home-interior:modular-kitchen-design.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:modular-kitchen-design.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:modular-kitchen-design.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/tv-unit",
+"title": "TV Unit",
+"sections": [
+{
+"key": "home-interior:tv-unit.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:tv-unit.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:tv-unit.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:tv-unit.process",
+"label": "Process"
+},
+{
+"key": "home-interior:tv-unit.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:tv-unit.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:tv-unit.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/outdoor-utility-area-space-planning",
+"title": "Outdoor Utility Area Space Planning",
+"sections": [
+{
+"key": "home-interior:outdoor-utility-area-space-planning.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:outdoor-utility-area-space-planning.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:outdoor-utility-area-space-planning.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:outdoor-utility-area-space-planning.process",
+"label": "Process"
+},
+{
+"key": "home-interior:outdoor-utility-area-space-planning.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:outdoor-utility-area-space-planning.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:outdoor-utility-area-space-planning.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/dining-room-interior",
+"title": "Dining Room Interior",
+"sections": [
+{
+"key": "home-interior:dining-room-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:dining-room-interior.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:dining-room-interior.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:dining-room-interior.process",
+"label": "Process"
+},
+{
+"key": "home-interior:dining-room-interior.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:dining-room-interior.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:dining-room-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/bed-room-interior",
+"title": "Bed Room Interior",
+"sections": [
+{
+"key": "home-interior:bed-room-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:bed-room-interior.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:bed-room-interior.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:bed-room-interior.process",
+"label": "Process"
+},
+{
+"key": "home-interior:bed-room-interior.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:bed-room-interior.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:bed-room-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/indoor-space-planning",
+"title": "Indoor Space Planning",
+"sections": [
+{
+"key": "home-interior:indoor-space-planning.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:indoor-space-planning.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:indoor-space-planning.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:indoor-space-planning.process",
+"label": "Process"
+},
+{
+"key": "home-interior:indoor-space-planning.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:indoor-space-planning.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:indoor-space-planning.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/home-painting-services",
+"title": "Home Painting Services",
+"sections": [
+{
+"key": "home-interior:home-painting-services.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:home-painting-services.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:home-painting-services.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:home-painting-services.process",
+"label": "Process"
+},
+{
+"key": "home-interior:home-painting-services.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:home-painting-services.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:home-painting-services.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "home-interior/pooja-room-design",
+"title": "Pooja Room and Shelves",
+"sections": [
+{
+"key": "home-interior:pooja-room-design.banner",
+"label": "Page banner"
+},
+{
+"key": "home-interior:pooja-room-design.intro",
+"label": "Introduction"
+},
+{
+"key": "home-interior:pooja-room-design.gallery",
+"label": "Gallery"
+},
+{
+"key": "home-interior:pooja-room-design.process",
+"label": "Process"
+},
+{
+"key": "home-interior:pooja-room-design.faq",
+"label": "FAQ"
+},
+{
+"key": "home-interior:pooja-room-design.related",
+"label": "Related services"
+},
+{
+"key": "home-interior:pooja-room-design.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior",
+"title": "Office Interior Services in Tamil Nadu",
+"sections": [
+{
+"key": "office-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior.list",
+"label": "Services"
+},
+{
+"key": "office-interior.why",
+"label": "Why choose us"
+},
+{
+"key": "office-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/glazing-cladding",
+"title": "Glazing Cladding",
+"sections": [
+{
+"key": "office-interior:glazing-cladding.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:glazing-cladding.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:glazing-cladding.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:glazing-cladding.process",
+"label": "Process"
+},
+{
+"key": "office-interior:glazing-cladding.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:glazing-cladding.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:glazing-cladding.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/false-ceiling",
+"title": "False Ceiling",
+"sections": [
+{
+"key": "office-interior:false-ceiling.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:false-ceiling.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:false-ceiling.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:false-ceiling.process",
+"label": "Process"
+},
+{
+"key": "office-interior:false-ceiling.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:false-ceiling.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:false-ceiling.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/flooring-designs",
+"title": "Flooring Designs",
+"sections": [
+{
+"key": "office-interior:flooring-designs.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:flooring-designs.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:flooring-designs.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:flooring-designs.process",
+"label": "Process"
+},
+{
+"key": "office-interior:flooring-designs.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:flooring-designs.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:flooring-designs.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/cctv",
+"title": "CCTV",
+"sections": [
+{
+"key": "office-interior:cctv.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:cctv.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:cctv.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:cctv.process",
+"label": "Process"
+},
+{
+"key": "office-interior:cctv.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:cctv.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:cctv.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/access-control-system",
+"title": "Access Control System",
+"sections": [
+{
+"key": "office-interior:access-control-system.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:access-control-system.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:access-control-system.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:access-control-system.process",
+"label": "Process"
+},
+{
+"key": "office-interior:access-control-system.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:access-control-system.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:access-control-system.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/hvac-works",
+"title": "HVAC Works",
+"sections": [
+{
+"key": "office-interior:hvac-works.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:hvac-works.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:hvac-works.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:hvac-works.process",
+"label": "Process"
+},
+{
+"key": "office-interior:hvac-works.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:hvac-works.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:hvac-works.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/door-system",
+"title": "Door System",
+"sections": [
+{
+"key": "office-interior:door-system.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:door-system.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:door-system.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:door-system.process",
+"label": "Process"
+},
+{
+"key": "office-interior:door-system.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:door-system.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:door-system.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/cabin-and-partitions",
+"title": "Cabin and Partitions",
+"sections": [
+{
+"key": "office-interior:cabin-and-partitions.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:cabin-and-partitions.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:cabin-and-partitions.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:cabin-and-partitions.process",
+"label": "Process"
+},
+{
+"key": "office-interior:cabin-and-partitions.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:cabin-and-partitions.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:cabin-and-partitions.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/wall-designs",
+"title": "Wall Designs",
+"sections": [
+{
+"key": "office-interior:wall-designs.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:wall-designs.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:wall-designs.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:wall-designs.process",
+"label": "Process"
+},
+{
+"key": "office-interior:wall-designs.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:wall-designs.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:wall-designs.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/fire-and-safety",
+"title": "Fire and Safety",
+"sections": [
+{
+"key": "office-interior:fire-and-safety.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:fire-and-safety.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:fire-and-safety.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:fire-and-safety.process",
+"label": "Process"
+},
+{
+"key": "office-interior:fire-and-safety.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:fire-and-safety.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:fire-and-safety.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/lights-works",
+"title": "Lights Works",
+"sections": [
+{
+"key": "office-interior:lights-works.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:lights-works.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:lights-works.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:lights-works.process",
+"label": "Process"
+},
+{
+"key": "office-interior:lights-works.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:lights-works.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:lights-works.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/network-control",
+"title": "Network Control",
+"sections": [
+{
+"key": "office-interior:network-control.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:network-control.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:network-control.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:network-control.process",
+"label": "Process"
+},
+{
+"key": "office-interior:network-control.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:network-control.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:network-control.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "office-interior/video-conferencing-works",
+"title": "Video Conferencing Works",
+"sections": [
+{
+"key": "office-interior:video-conferencing-works.banner",
+"label": "Page banner"
+},
+{
+"key": "office-interior:video-conferencing-works.intro",
+"label": "Introduction"
+},
+{
+"key": "office-interior:video-conferencing-works.gallery",
+"label": "Gallery"
+},
+{
+"key": "office-interior:video-conferencing-works.process",
+"label": "Process"
+},
+{
+"key": "office-interior:video-conferencing-works.faq",
+"label": "FAQ"
+},
+{
+"key": "office-interior:video-conferencing-works.related",
+"label": "Related services"
+},
+{
+"key": "office-interior:video-conferencing-works.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior",
+"title": "Commercial Interior Services in Tamil Nadu",
+"sections": [
+{
+"key": "commercial-interior.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior.list",
+"label": "Services"
+},
+{
+"key": "commercial-interior.why",
+"label": "Why choose us"
+},
+{
+"key": "commercial-interior.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/glazing-cladding",
+"title": "Glazing Cladding",
+"sections": [
+{
+"key": "commercial-interior:glazing-cladding.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:glazing-cladding.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:glazing-cladding.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:glazing-cladding.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:glazing-cladding.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:glazing-cladding.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:glazing-cladding.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/false-ceiling",
+"title": "False Ceiling",
+"sections": [
+{
+"key": "commercial-interior:false-ceiling.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:false-ceiling.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:false-ceiling.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:false-ceiling.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:false-ceiling.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:false-ceiling.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:false-ceiling.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/flooring-designs",
+"title": "Flooring Designs",
+"sections": [
+{
+"key": "commercial-interior:flooring-designs.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:flooring-designs.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:flooring-designs.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:flooring-designs.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:flooring-designs.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:flooring-designs.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:flooring-designs.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/cctv",
+"title": "CCTV",
+"sections": [
+{
+"key": "commercial-interior:cctv.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:cctv.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:cctv.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:cctv.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:cctv.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:cctv.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:cctv.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/access-control-system",
+"title": "Access Control System",
+"sections": [
+{
+"key": "commercial-interior:access-control-system.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:access-control-system.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:access-control-system.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:access-control-system.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:access-control-system.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:access-control-system.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:access-control-system.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/hvac-works",
+"title": "HVAC Works",
+"sections": [
+{
+"key": "commercial-interior:hvac-works.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:hvac-works.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:hvac-works.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:hvac-works.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:hvac-works.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:hvac-works.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:hvac-works.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/door-system",
+"title": "Door System",
+"sections": [
+{
+"key": "commercial-interior:door-system.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:door-system.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:door-system.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:door-system.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:door-system.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:door-system.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:door-system.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/cabin-and-partitions",
+"title": "Cabin and Partitions",
+"sections": [
+{
+"key": "commercial-interior:cabin-and-partitions.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:cabin-and-partitions.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:cabin-and-partitions.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:cabin-and-partitions.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:cabin-and-partitions.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:cabin-and-partitions.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:cabin-and-partitions.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/wall-designs",
+"title": "Wall Designs",
+"sections": [
+{
+"key": "commercial-interior:wall-designs.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:wall-designs.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:wall-designs.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:wall-designs.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:wall-designs.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:wall-designs.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:wall-designs.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/fire-and-safety",
+"title": "Fire and Safety",
+"sections": [
+{
+"key": "commercial-interior:fire-and-safety.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:fire-and-safety.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:fire-and-safety.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:fire-and-safety.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:fire-and-safety.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:fire-and-safety.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:fire-and-safety.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/lights-works",
+"title": "Lights Works",
+"sections": [
+{
+"key": "commercial-interior:lights-works.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:lights-works.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:lights-works.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:lights-works.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:lights-works.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:lights-works.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:lights-works.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/network-control",
+"title": "Network Control",
+"sections": [
+{
+"key": "commercial-interior:network-control.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:network-control.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:network-control.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:network-control.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:network-control.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:network-control.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:network-control.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "commercial-interior/video-conferencing-works",
+"title": "Video Conferencing Works",
+"sections": [
+{
+"key": "commercial-interior:video-conferencing-works.banner",
+"label": "Page banner"
+},
+{
+"key": "commercial-interior:video-conferencing-works.intro",
+"label": "Introduction"
+},
+{
+"key": "commercial-interior:video-conferencing-works.gallery",
+"label": "Gallery"
+},
+{
+"key": "commercial-interior:video-conferencing-works.process",
+"label": "Process"
+},
+{
+"key": "commercial-interior:video-conferencing-works.faq",
+"label": "FAQ"
+},
+{
+"key": "commercial-interior:video-conferencing-works.related",
+"label": "Related services"
+},
+{
+"key": "commercial-interior:video-conferencing-works.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects",
+"title": "Projects",
+"sections": [
+{
+"key": "projects.banner",
+"label": "Page banner"
+},
+{
+"key": "projects.list",
+"label": "Projects"
+},
+{
+"key": "projects.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects/teak-and-terrazzo-residence",
+"title": "Teak and Terrazzo Residence",
+"sections": [
+{
+"key": "projects:teak-and-terrazzo-residence.banner",
+"label": "Page banner"
+},
+{
+"key": "projects:teak-and-terrazzo-residence.facts",
+"label": "Project facts"
+},
+{
+"key": "projects:teak-and-terrazzo-residence.gallery",
+"label": "Gallery"
+},
+{
+"key": "projects:teak-and-terrazzo-residence.more",
+"label": "More projects"
+},
+{
+"key": "projects:teak-and-terrazzo-residence.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects/courtyard-villa",
+"title": "Courtyard Villa",
+"sections": [
+{
+"key": "projects:courtyard-villa.banner",
+"label": "Page banner"
+},
+{
+"key": "projects:courtyard-villa.facts",
+"label": "Project facts"
+},
+{
+"key": "projects:courtyard-villa.gallery",
+"label": "Gallery"
+},
+{
+"key": "projects:courtyard-villa.more",
+"label": "More projects"
+},
+{
+"key": "projects:courtyard-villa.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects/mandir-and-marble-home",
+"title": "Mandir and Marble Home",
+"sections": [
+{
+"key": "projects:mandir-and-marble-home.banner",
+"label": "Page banner"
+},
+{
+"key": "projects:mandir-and-marble-home.facts",
+"label": "Project facts"
+},
+{
+"key": "projects:mandir-and-marble-home.gallery",
+"label": "Gallery"
+},
+{
+"key": "projects:mandir-and-marble-home.more",
+"label": "More projects"
+},
+{
+"key": "projects:mandir-and-marble-home.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects/studio-workplace",
+"title": "Studio Workplace",
+"sections": [
+{
+"key": "projects:studio-workplace.banner",
+"label": "Page banner"
+},
+{
+"key": "projects:studio-workplace.facts",
+"label": "Project facts"
+},
+{
+"key": "projects:studio-workplace.gallery",
+"label": "Gallery"
+},
+{
+"key": "projects:studio-workplace.more",
+"label": "More projects"
+},
+{
+"key": "projects:studio-workplace.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects/boutique-and-cafe",
+"title": "Boutique and Cafe",
+"sections": [
+{
+"key": "projects:boutique-and-cafe.banner",
+"label": "Page banner"
+},
+{
+"key": "projects:boutique-and-cafe.facts",
+"label": "Project facts"
+},
+{
+"key": "projects:boutique-and-cafe.gallery",
+"label": "Gallery"
+},
+{
+"key": "projects:boutique-and-cafe.more",
+"label": "More projects"
+},
+{
+"key": "projects:boutique-and-cafe.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "projects/hotel-lobby-refresh",
+"title": "Hotel Lobby Refresh",
+"sections": [
+{
+"key": "projects:hotel-lobby-refresh.banner",
+"label": "Page banner"
+},
+{
+"key": "projects:hotel-lobby-refresh.facts",
+"label": "Project facts"
+},
+{
+"key": "projects:hotel-lobby-refresh.gallery",
+"label": "Gallery"
+},
+{
+"key": "projects:hotel-lobby-refresh.more",
+"label": "More projects"
+},
+{
+"key": "projects:hotel-lobby-refresh.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "gallery",
+"title": "Interior Design Gallery",
+"sections": [
+{
+"key": "gallery.banner",
+"label": "Page banner"
+},
+{
+"key": "gallery.grid",
+"label": "Gallery"
+},
+{
+"key": "gallery.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "portfolio",
+"title": "Portfolio",
+"sections": [
+{
+"key": "portfolio.banner",
+"label": "Page banner"
+},
+{
+"key": "portfolio.grid",
+"label": "Portfolio"
+},
+{
+"key": "portfolio.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "process",
+"title": "Our Interior Design Process",
+"sections": [
+{
+"key": "process.banner",
+"label": "Page banner"
+},
+{
+"key": "process.process",
+"label": "Process"
+},
+{
+"key": "process.detail",
+"label": "Details"
+},
+{
+"key": "process.why",
+"label": "Why choose us"
+},
+{
+"key": "process.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "testimonials",
+"title": "Client Testimonials",
+"sections": [
+{
+"key": "testimonials.banner",
+"label": "Page banner"
+},
+{
+"key": "testimonials.testimonials",
+"label": "Testimonials"
+},
+{
+"key": "testimonials.how",
+"label": "Share a review"
+},
+{
+"key": "testimonials.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "faq",
+"title": "Interior Design FAQ",
+"sections": [
+{
+"key": "faq.banner",
+"label": "Page banner"
+},
+{
+"key": "faq.faq",
+"label": "FAQ"
+},
+{
+"key": "faq.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "pricing",
+"title": "Interior Design Packages and Pricing",
+"sections": [
+{
+"key": "pricing.banner",
+"label": "Page banner"
+},
+{
+"key": "pricing.pricing",
+"label": "Pricing"
+},
+{
+"key": "pricing.faq",
+"label": "FAQ"
+},
+{
+"key": "pricing.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "contact",
+"title": "Contact Us",
+"sections": [
+{
+"key": "contact.banner",
+"label": "Page banner"
+},
+{
+"key": "contact.contact",
+"label": "Contact and booking"
+},
+{
+"key": "contact.map",
+"label": "Map"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "services",
+"title": "All Interior Services",
+"sections": [
+{
+"key": "services.banner",
+"label": "Page banner"
+},
+{
+"key": "services.home-interior",
+"label": "Home Interior"
+},
+{
+"key": "services.office-interior",
+"label": "Office Interior"
+},
+{
+"key": "services.commercial-interior",
+"label": "Commercial Interior"
+},
+{
+"key": "services.cta",
+"label": "Call to action"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "privacy-policy",
+"title": "Privacy Policy",
+"sections": [
+{
+"key": "privacy-policy.banner",
+"label": "Page banner"
+},
+{
+"key": "privacy-policy.body",
+"label": "Content"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "terms-and-conditions",
+"title": "Terms and Conditions",
+"sections": [
+{
+"key": "terms-and-conditions.banner",
+"label": "Page banner"
+},
+{
+"key": "terms-and-conditions.body",
+"label": "Content"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "cookie-policy",
+"title": "Cookie Policy",
+"sections": [
+{
+"key": "cookie-policy.banner",
+"label": "Page banner"
+},
+{
+"key": "cookie-policy.body",
+"label": "Content"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "disclaimer",
+"title": "Disclaimer",
+"sections": [
+{
+"key": "disclaimer.banner",
+"label": "Page banner"
+},
+{
+"key": "disclaimer.body",
+"label": "Content"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "refund-and-return-policy",
+"title": "Refund and Return Policy",
+"sections": [
+{
+"key": "refund-and-return-policy.banner",
+"label": "Page banner"
+},
+{
+"key": "refund-and-return-policy.body",
+"label": "Content"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+},
+{
+"id": "sitemap",
+"title": "Sitemap",
+"sections": [
+{
+"key": "sitemap.banner",
+"label": "Page banner"
+},
+{
+"key": "sitemap.list",
+"label": "Sitemap"
+},
+{
+"key": "global.footer",
+"label": "Footer"
+}
+]
+}
+]
